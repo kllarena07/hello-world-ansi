@@ -19,9 +19,9 @@ fn main() {
         for val in cycling_iter {
             println!("{}", val);
             if val == &"\x1b[48;2;0;255;0m\x1b[2J" {
-                println!("\x1b[12;40H\x1b[30mHello World!\x1b[0m");
+                println!("\x1b[12;40H\x1b[30mHello World! (Ctrl + C) to quit\x1b[0m");
             } else {
-                println!("\x1b[12;40H\x1b[37mHello World!\x1b[0m");
+                println!("\x1b[12;40H\x1b[37mHello World! (Ctrl + C) to quit\x1b[0m");
             }
             thread::sleep(Duration::from_secs(1));
         }
